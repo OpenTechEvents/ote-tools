@@ -16,7 +16,7 @@
     "@event-calendar/core": "5.22.0",
     "@opentechevents/preview-feed": "workspace:*",
     "dompurify": "^3.5.0",
-    "marked": "^18.2.1"
+    "marked": "^18.4.0"
   },
   "devDependencies": {
     "@types/node": "^22.0.0",
